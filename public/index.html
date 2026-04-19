@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PUBG Mobile Stats Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <div class="main-container">
+    <section class="card">
+      <div class="hero">
+        <div class="logo-block">
+          <div class="logo-mark">PUBG</div>
+          <div class="logo-text">
+            <h1>Mobile Stats</h1>
+            <p>Pro track & win board</p>
+          </div>
+        </div>
+        <div class="hero-badge">Battle-ready</div>
+      </div>
+
+      <p class="subtitle">Search any PUBG player and see their KD ratio, wins, and matches in a premium game-style layout.</p>
+
+      <div class="search-row">
+        <input id="playerName" type="text" placeholder="Type a PUBG player name..." autocomplete="off">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <span class="loader-dot"></span>
+        <span class="loader-dot"></span>
+        <span class="loader-dot"></span>
+        <span>Searching for player stats...</span>
+      </div>
+
+      <div id="playerCard" class="player-card hidden">
+        <div class="rank-icon">R</div>
+        <div class="player-info">
+          <span class="player-label">Player</span>
+          <h2 id="playerNameLabel">Unknown</h2>
+        </div>
+      </div>
+
+      <div id="statsGrid" class="stats-grid hidden">
+        <article class="stat-card card-kd">
+          <span>KD Ratio</span>
+          <strong id="kdValue">0.00</strong>
+        </article>
+        <article class="stat-card card-wins">
+          <span>Wins</span>
+          <strong id="winsValue">0</strong>
+        </article>
+        <article class="stat-card card-matches">
+          <span>Matches</span>
+          <strong id="matchesValue">0</strong>
+        </article>
+      </div>
+
+      <p class="footer">Developed by <strong>Saqib</strong></p>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
